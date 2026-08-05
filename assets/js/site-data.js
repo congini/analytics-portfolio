@@ -113,6 +113,16 @@ window.PORTFOLIO_DATA = {
           "Quinnipiac shot density comparison showing last five games versus first 27 games for the 2025-26 season."
       },
       {
+        title: "Quinnipiac 2025–26 Scouting Report",
+        shortDescription:
+          "This one-page scouting report was built in Python using scraped Synergy data for Quinnipiac’s 2025–26 season. It combines rotation production, offensive and defensive play-type profiles, and real-coordinate shot tendency maps displayed over a custom Quinnipiac court.",
+        image: "assets/img/quinnipiac-scouting-report.png",
+        mediaWidth: 3300,
+        mediaHeight: 2550,
+        alt:
+          "Quinnipiac 2025-26 one-page scouting report with rotation production, offensive and defensive play-type profiles, and shot tendency maps."
+      },
+      {
         title: "NFL 4th Down Trends",
         shortDescription:
           "A three-part visual set tracking NFL 4th down aggression, decision tendencies, and EPA shifts across recent seasons.",
